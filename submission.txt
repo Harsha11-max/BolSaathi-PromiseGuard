@@ -1,0 +1,21 @@
+BolSaathi — A Repair Shop That Runs on Conversation
+
+In India's neighbourhood mobile repair shops, business moves through conversations, but important details often remain scattered across notebooks, memory, and WhatsApp chats. A forgotten advance payment, misplaced repair record, or misunderstood delivery promise can lead to customer disputes, delayed pickups, and lost income.
+
+Who faces this problem? Small mobile repair shop owners and technicians, particularly those managing busy counters with limited staff. They encounter it repeatedly throughout the day while accepting devices, discussing repair costs, collecting advances, checking progress, and returning phones.
+
+Our solution is BolSaathi, a mobile-first, voice-first repair and payment assistant that lets shopkeepers manage their entire repair workflow through natural Hindi, English, or Hinglish conversations.
+
+A shopkeeper simply says, “Ravi ka Samsung phone, charging problem, estimate 800 rupees, 200 advance, Friday ready.”
+
+BolSaathi identifies the customer, device, issue, estimate, advance, and promised delivery date. It calculates the outstanding ₹600 and reads the details back aloud before saving anything.
+
+If information is missing, BolSaathi asks a conversational follow-up instead of displaying a complicated form. If the shopkeeper says, “Advance 300 tha,” it corrects the amount and recalculates the balance.
+
+Later, the shopkeeper can ask, “Friday ko kaunse phones ready hain?” or say, “Ravi ka phone ready ho gaya.” BolSaathi retrieves the relevant records, updates repair progress, and prepares a WhatsApp pickup message. Its Trust Ledger keeps a history of changes to reduce misunderstandings.
+
+Why voice first? Repair technicians frequently have occupied hands, serve multiple customers simultaneously, and communicate naturally in mixed languages. Typing detailed records after every conversation interrupts their actual work.
+
+BolSaathi transforms everyday shop conversations into confirmed, searchable business records, making digital management more accessible to India's smallest repair businesses.
+
+Our vision: A neighbourhood business shouldn't need a keyboard, complicated software, or a dedicated accountant to stay organised. It should only need its voice.

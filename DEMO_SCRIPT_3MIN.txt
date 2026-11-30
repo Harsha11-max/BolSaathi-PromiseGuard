@@ -1,0 +1,28 @@
+BOLSAATHI PROMISEGUARD — 2 MIN 45 SEC DEMO SCRIPT
+
+0:00–0:20 | HOOK
+“Neighbourhood repair shops make many promises every day: which phone, what repair, how much advance, and when it will be ready. Those details often live in memory or notebooks. BolSaathi turns the conversation into a confirmed repair record.”
+
+0:20–0:55 | CREATE + CLARIFY
+Open the app. Use the Quick Demo Utterance for the new Neha job, or speak:
+“Neha ka Samsung M14, charging problem, estimate 800 rupees, 200 advance, Friday ready.”
+Point out the pending confirmation card. Explain that it is not saved yet. If demonstrating the missing-field flow, choose the incomplete Rahul example and answer the assistant’s follow-up question.
+
+0:55–1:25 | CORRECT + CONFIRM
+Say/click: “Advance 300 tha.” Then: “Estimate 900 kar do.”
+Show the updated calculation: ₹900 estimate – ₹300 advance = ₹600 due.
+Say “Haan save karo” and show the saved ledger card. Open the Trust Trail to show the timestamped changes.
+
+1:25–1:55 | RETRIEVE + STATUS
+Ask: “Friday ko kaunse phones ready hain?” Show matching jobs.
+Ask: “Ravi ka kitna balance baaki hai?” Show the highlighted record and balance.
+Say: “Neha ka phone ready ho gaya.” Show the status update and open the WhatsApp pickup-message preview. State clearly that the user must choose and send the message; it is not sent automatically.
+
+1:55–2:25 | WHY IT IS DIFFERENT
+“BolSaathi is not just speech-to-text. It asks for missing information, reads back the agreement, waits for confirmation, supports corrections, and keeps a visible change history. If a customer is ambiguous, the safe behaviour is to ask—not guess.”
+
+2:25–2:45 | LIMITATIONS + CLOSE
+“This is a browser prototype using a rule-based conversation engine and local browser storage. Speech recognition depends on browser support and may require internet. The demo phrases provide a reliable fallback. Our next step is a small shop pilot, followed by secure accounts, cloud backup and stronger language coverage.”
+
+BACKUP
+If microphone access or recognition fails, use the Quick Demo Utterance chips. They trigger the same application logic; do not pretend the microphone worked.

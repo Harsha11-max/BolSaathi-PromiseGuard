@@ -1,0 +1,24 @@
+BOLSAATHI — 60-SECOND DEMO SCRIPT
+
+HOOK (0–10s)
+“Mobile repair shops remember dozens of spoken promises each day: which phone, what problem, how much advance, and when to return it. One missed detail damages customer trust. BolSaathi turns these conversations into confirmed records.”
+
+VOICE CREATE + CONFIRMATION (10–28s)
+Click New job or speak:
+“Neha ka Samsung M14 phone, charging problem, estimate 800 rupees, 200 advance, Friday ready.”
+Point out: Job NOT SAVED yet. BolSaathi asks for confirmation.
+Say: “Advance 300 tha.” Then “Estimate 900 kar do.”
+Show ₹600 remaining and say “Haan save karo.”
+
+RETRIEVAL + ACTION (28–45s)
+Click Friday jobs and show the two seeded Friday jobs plus Neha.
+Say “Ravi ka kitna balance baaki hai?” Show ₹600 highlighted.
+Say “Neha ka phone ready ho gaya.” Show new Ready badge.
+Open WhatsApp preview: it is prepared, not automatically sent.
+
+DIFFERENTIATOR (45–60s)
+Open Neha's Trust Trail. Show logged corrections and confirmed changes.
+“BolSaathi is voice-first end-to-end: it asks missing questions, confirms what it heard, corrects amounts, updates statuses, and retrieves records. The keyboard isn't the product; the conversation is.”
+
+BACKUP DEMO
+If microphone is unsupported or the Wi-Fi fails, the Quick Demo Utterances pills invoke exactly the same conversation engine without requiring mic access.
